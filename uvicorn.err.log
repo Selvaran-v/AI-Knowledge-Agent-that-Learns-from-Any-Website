@@ -1,0 +1,77 @@
+INFO:     Will watch for changes in these directories: ['D:\\SUDHARSAN\\PROJECTS\\sulva']
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [27908] using StatReload
+INFO:     Started server process [9584]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+2026-06-27 16:07:30,691 - backend.vector_store - INFO - Loaded existing vector store for 3f387ea24c53d820cbe2002e2c7aea54
+2026-06-27 16:07:33,117 - backend.crawler - INFO - Crawling: https://requests.readthedocs.io/ (Depth: 0)
+2026-06-27 16:08:39,310 - backend.crawler - INFO - Crawling: https://requests.readthedocs.io/user/install/ (Depth: 1)
+2026-06-27 16:08:39,839 - backend.crawler - INFO - Crawling: https://requests.readthedocs.io (Depth: 1)
+2026-06-27 16:09:52,242 - backend.crawler - INFO - Crawling: https://requests.readthedocs.io/user/quickstart/ (Depth: 1)
+2026-06-27 16:09:52,367 - backend.crawler - ERROR - Error crawling https://requests.readthedocs.io/user/quickstart/: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://requests.readthedocs.io/user/quickstart/
+Call log:
+  - navigating to "https://requests.readthedocs.io/user/quickstart/", waiting until "domcontentloaded"
+
+2026-06-27 16:09:52,367 - backend.crawler - INFO - Crawling: https://requests.readthedocs.io/user/advanced/ (Depth: 1)
+2026-06-27 16:09:58,163 - backend.crawler - ERROR - Error crawling https://requests.readthedocs.io/user/advanced/: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://requests.readthedocs.io/user/advanced/
+Call log:
+  - navigating to "https://requests.readthedocs.io/user/advanced/", waiting until "domcontentloaded"
+
+2026-06-27 16:09:58,165 - backend.crawler - INFO - Crawling: https://requests.readthedocs.io/user/authentication/ (Depth: 1)
+2026-06-27 16:09:58,219 - backend.crawler - ERROR - Error crawling https://requests.readthedocs.io/user/authentication/: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://requests.readthedocs.io/user/authentication/
+Call log:
+  - navigating to "https://requests.readthedocs.io/user/authentication/", waiting until "domcontentloaded"
+
+2026-06-27 16:09:58,219 - backend.crawler - INFO - Crawling: https://requests.readthedocs.io/community/recommended/ (Depth: 1)
+2026-06-27 16:09:58,243 - backend.crawler - ERROR - Error crawling https://requests.readthedocs.io/community/recommended/: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://requests.readthedocs.io/community/recommended/
+Call log:
+  - navigating to "https://requests.readthedocs.io/community/recommended/", waiting until "domcontentloaded"
+
+2026-06-27 16:09:58,244 - backend.crawler - INFO - Crawling: https://requests.readthedocs.io/community/faq/ (Depth: 1)
+2026-06-27 16:09:58,280 - backend.crawler - ERROR - Error crawling https://requests.readthedocs.io/community/faq/: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://requests.readthedocs.io/community/faq/
+Call log:
+  - navigating to "https://requests.readthedocs.io/community/faq/", waiting until "domcontentloaded"
+
+2026-06-27 16:09:58,280 - backend.crawler - INFO - Crawling: https://requests.readthedocs.io/community/out-there/ (Depth: 1)
+2026-06-27 16:09:58,300 - backend.crawler - ERROR - Error crawling https://requests.readthedocs.io/community/out-there/: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://requests.readthedocs.io/community/out-there/
+Call log:
+  - navigating to "https://requests.readthedocs.io/community/out-there/", waiting until "domcontentloaded"
+
+2026-06-27 16:09:58,301 - backend.crawler - INFO - Crawling: https://requests.readthedocs.io/community/support/ (Depth: 1)
+2026-06-27 16:09:58,322 - backend.crawler - ERROR - Error crawling https://requests.readthedocs.io/community/support/: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://requests.readthedocs.io/community/support/
+Call log:
+  - navigating to "https://requests.readthedocs.io/community/support/", waiting until "domcontentloaded"
+
+2026-06-27 16:09:58,323 - backend.crawler - INFO - Crawling: https://requests.readthedocs.io/community/vulnerabilities/ (Depth: 1)
+2026-06-27 16:09:58,346 - backend.crawler - ERROR - Error crawling https://requests.readthedocs.io/community/vulnerabilities/: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://requests.readthedocs.io/community/vulnerabilities/
+Call log:
+  - navigating to "https://requests.readthedocs.io/community/vulnerabilities/", waiting until "domcontentloaded"
+
+2026-06-27 16:09:58,347 - backend.crawler - INFO - Crawling: https://requests.readthedocs.io/community/release-process/ (Depth: 1)
+2026-06-27 16:09:58,382 - backend.crawler - ERROR - Error crawling https://requests.readthedocs.io/community/release-process/: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://requests.readthedocs.io/community/release-process/
+Call log:
+  - navigating to "https://requests.readthedocs.io/community/release-process/", waiting until "domcontentloaded"
+
+2026-06-27 16:09:58,382 - backend.crawler - INFO - Crawling: https://requests.readthedocs.io/community/updates/ (Depth: 1)
+2026-06-27 16:09:58,415 - backend.crawler - ERROR - Error crawling https://requests.readthedocs.io/community/updates/: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://requests.readthedocs.io/community/updates/
+Call log:
+  - navigating to "https://requests.readthedocs.io/community/updates/", waiting until "domcontentloaded"
+
+2026-06-27 16:09:58,416 - backend.crawler - INFO - Crawling: https://requests.readthedocs.io/api/ (Depth: 1)
+2026-06-27 16:09:58,447 - backend.crawler - ERROR - Error crawling https://requests.readthedocs.io/api/: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://requests.readthedocs.io/api/
+Call log:
+  - navigating to "https://requests.readthedocs.io/api/", waiting until "domcontentloaded"
+
+2026-06-27 16:09:58,449 - backend.crawler - INFO - Crawling: https://requests.readthedocs.io/dev/contributing/ (Depth: 1)
+2026-06-27 16:09:58,482 - backend.crawler - ERROR - Error crawling https://requests.readthedocs.io/dev/contributing/: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://requests.readthedocs.io/dev/contributing/
+Call log:
+  - navigating to "https://requests.readthedocs.io/dev/contributing/", waiting until "domcontentloaded"
+
+2026-06-27 16:09:58,483 - backend.crawler - INFO - Crawling: https://requests.readthedocs.io/dev/authors/ (Depth: 1)
+2026-06-27 16:09:58,546 - backend.crawler - ERROR - Error crawling https://requests.readthedocs.io/dev/authors/: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://requests.readthedocs.io/dev/authors/
+Call log:
+  - navigating to "https://requests.readthedocs.io/dev/authors/", waiting until "domcontentloaded"
+
+2026-06-27 16:10:58,398 - backend.crawler - INFO - Crawling completed for https://requests.readthedocs.io/
+2026-06-27 16:12:10,421 - backend.vector_store - INFO - Loaded existing vector store for 3f387ea24c53d820cbe2002e2c7aea54
